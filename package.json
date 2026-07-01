@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://digvijay-ids.github.io/TestN8NAgents/",
+  "homepage": "https://docfilling.noetherip.com/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
