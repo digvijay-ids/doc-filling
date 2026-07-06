@@ -7,6 +7,7 @@ import { Checkbox } from '@/components/ui/checkbox';
 import { Label } from '@/components/ui/label';
 import { useAppState } from '@/context/AppStateContext';
 import { DocType, DOC_TYPE_OPTIONS } from '@/types/docTypes';
+import { AttorneySelect } from '@/components/AttorneySelect';
 
 export const SearchForm = () => {
   const { documents, setDocumentsFormValues, searchFile, downloadFile, resetDocuments } = useAppState();
@@ -115,6 +116,13 @@ export const SearchForm = () => {
                 <span>{validationError}</span>
               </div>
             )}
+          </div>
+
+          <div className="space-y-2">
+            <Label className="text-sm font-medium text-foreground">
+              Attorney <span className="font-normal text-muted-foreground">(optional)</span>
+            </Label>
+            <AttorneySelect />
           </div>
 
           <div className="space-y-3">
