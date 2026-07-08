@@ -34,7 +34,7 @@ App.tsx
 
 - PCT number input with same validation logic (extracted/reused)
 - "Submit" button triggers two sequential API calls:
-  - **API 1**: `GET https://noetherip-d-doc-filling.azurewebsites.net/api/DocProcessing/claims?pctNumber=...` — fetches WIPO claims
+  - **API 1**: `GET https://localhost:7196/api/DocProcessing/claims?pctNumber=...` — fetches WIPO claims
   - **API 2**: `POST https://n8n.noetherip.com/webhook/wipo-claims` — sends claims, receives US compliant claims
 - After both calls complete, shows a split-panel comparison view
 
